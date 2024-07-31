@@ -1,4 +1,4 @@
-### Join SaprotHub Organization
+# Join SaprotHub Organization
 
 Before contributing to SaprotHub, you need to join the SaprotHub Huggingface Organization to gain write access to the subset of repos within the Organization that you have created.
 
@@ -6,16 +6,11 @@ Before contributing to SaprotHub, you need to join the SaprotHub Huggingface Org
 
 
 
-### Contribute to SaprotHub
+# Contribute to SaprotHub
 
 You have two ways to contribute to SaprotHub:
 
-1. Transfer your model to SaprotHub (Recommended)
-2. Create a new model repository and upload model files
-
-
-
-**Transfer your model to SaprotHub (Recommended)**
+## 1. Transfer your model to SaprotHub (Recommended)
 
 Once you have uploaded the model to your Huggingface repository using ColabSaprot, you can directly transfer your model to SaprotHub.
 
@@ -23,7 +18,7 @@ Once you have uploaded the model to your Huggingface repository using ColabSapro
 
 
 
-**Create a new model repository and upload model files**
+## 2. Create a new model repository and upload model files
 
 You can manually create a new model repository on SaprotHub, and then upload the model files to this repository.
 
