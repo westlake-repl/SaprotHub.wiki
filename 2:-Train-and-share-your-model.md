@@ -1,10 +1,8 @@
-For classification or regression task, you can **train** your model based on SaProt, or **continually train** a SaprotHub model (trained on ColabSaprot)
-
-### Video
+# Video
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/r42z1hvYKfw/0.jpg)](https://www.youtube.com/watch?v=r42z1hvYKfw)
 
-### Task type
+# Task type
 
 1. Classification Task
 2. Regression Task
@@ -12,7 +10,7 @@ For classification or regression task, you can **train** your model based on SaP
 4. Pair Classification Task
 5. Pair Regression Task
 
-### Base model
+# Base model
 
 Click <a href="#overview-model">here</a> for detailed information on each model type.
 
@@ -22,7 +20,7 @@ Click <a href="#overview-model">here</a> for detailed information on each model 
 4. Shared by peers on SaprotHub
 5. Saved in your local computer
 
-### Training dataset
+# Training dataset
 
 Dataset should be a .csv file with three required columns: `sequence`, `label` and `stage`
 
@@ -30,13 +28,13 @@ Dataset should be a .csv file with three required columns: `sequence`, `label` a
 - The content of column `label` depends on your **task type**. See the table
 - The column `stage` indicate whether the sample is used for training, validation, or testing. Ensure your dataset includes samples for all three stages. The values are: `train`, `valid`, `test`.
 
-| Data type                       | Interface         | Input                                                                                                                                                         | Example                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| ------------------------------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `Multiple AA Sequences`       | An upload button  | `file`: the .csv file                                                                                                                                       | <img src="https://github.com/westlake-repl/SaprotHub/blob/main/Figure/train/dataset/aa.png?raw=true" height="200" width="700px" align="center">                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| `Multiple SA Sequences`       | An upload button  | `file`: the .csv file                                                                                                                                       | <img src="https://github.com/westlake-repl/SaprotHub/blob/main/Figure/train/dataset/sa.png?raw=true" height="200" width="700px" align="center">                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| `Multiple UniProt IDs`        | An upload button  | `file`: the .csv file                                                                                                                                       | <img src="https://github.com/westlake-repl/SaprotHub/blob/main/Figure/train/dataset/uniprot_id.png?raw=true" height="250" width="700px" align="center">                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| Data type                     | Interface         | Input                                                        | Example                                                      |
+| ----------------------------- | ----------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| `Multiple AA Sequences`       | An upload button  | `file`: the .csv file                                        | <img src="https://github.com/westlake-repl/SaprotHub/blob/main/Figure/train/dataset/aa.png?raw=true" height="200" width="700px" align="center"> |
+| `Multiple SA Sequences`       | An upload button  | `file`: the .csv file                                        | <img src="https://github.com/westlake-repl/SaprotHub/blob/main/Figure/train/dataset/sa.png?raw=true" height="200" width="700px" align="center"> |
+| `Multiple UniProt IDs`        | An upload button  | `file`: the .csv file                                        | <img src="https://github.com/westlake-repl/SaprotHub/blob/main/Figure/train/dataset/uniprot_id.png?raw=true" height="250" width="700px" align="center"> |
 | `Multiple PDB/CIF Structures` | Two upload button | `file`: a .csv file containing three columns: `Sqeuence`, `type` and `chain<br />sturcture files`: a .zip file containing all the structure files | `type`: Indicate whether the structure file is a real PDB structure or an AlphaFold 2 predicted structure. For AF2 (AlphaFold 2) structures, we will apply pLDDT masking. The value must be either "PDB" or "AF2".<br />`chain`: For real PDB structures, since multiple chains may exist in one .pdb file, it is necessary to specify which chain is used. For AF2 structures, the chain is assumed to be A by default.<br /><img src="https://github.com/westlake-repl/SaprotHub/blob/main/Figure/train/dataset/pdb.png?raw=true" height="150" width="700px" align="center"> |
-| `SaprotHub Dataset`           | An input box      | `Dataset ID`: SaprotHub Dataset ID                                                                                                                          | Find more datasets on[SaprotHub](https://huggingface.co/SaProtHub)<br /><img src="https://github.com/westlake-repl/SaProtHub/blob/main/Figure/Huggingface_ID.png?raw=true" height="100" width="700px" align="center">                                                                                                                                                                                                                                                                                                                                                                 |
+| `SaprotHub Dataset`           | An input box      | `Dataset ID`: SaprotHub Dataset ID                           | Find more datasets on[SaprotHub](https://huggingface.co/SaProtHub)<br /><img src="https://github.com/westlake-repl/SaProtHub/blob/main/Figure/Huggingface_ID.png?raw=true" height="100" width="700px" align="center"> |
 
 Example of comlum `label` for different task type (the data type in these examples is `Multiple SA sequences`)
 
@@ -46,7 +44,7 @@ Example of comlum `label` for different task type (the data type in these exampl
 | Protein-level regression     | Numerical values                               | <img src="https://github.com/westlake-repl/SaProtHub/blob/main/Figure/train/dataset/label-regr.png?raw=true" height="100" width="700px" align="center"> | - Each protein sequence has a corresponding numerical label to represent the value of some property. |
 | Residue-level classification | A list of category indices for each amino acid | <img src="https://github.com/westlake-repl/SaProtHub/blob/main/Figure/train/dataset/label-aa_cls.png?raw=true" height="100" width="700px" align="center"> | - The task have 3 animo acid categories: 0, 1, 2.<br />- Each animo acid has a corresponding category index. |
 
-### Training config
+# Training config
 
 | Training config | Description                                                  |
 | --------------- | ------------------------------------------------------------ |
@@ -58,7 +56,7 @@ Example of comlum `label` for different task type (the data type in these exampl
 
 
 
-### Upload model
+# Upload model
 
 You can upload the model to your Huggingface repository and then contribute it to SaprotHub.
 
@@ -85,7 +83,7 @@ You can also edit the model card (readme.md) to provide more information such as
 
 
 
-### Instruction
+# Instruction
 
 Step 1
 
