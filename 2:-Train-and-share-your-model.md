@@ -12,7 +12,7 @@
 
 # Base model
 
-Click <a href="#overview-model">here</a> for detailed information on each model type.
+Click [here](https://github.com/westlake-repl/SaprotHub/wiki/0.3:-Model-Overview#model-type) for detailed information on each model type.
 
 1. Official pretrained SaProt (35M)
 2. Official pretrained SaProt (650M)
