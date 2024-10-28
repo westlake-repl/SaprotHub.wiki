@@ -1,7 +1,7 @@
 Welcome to the SaprotHub wiki!
 
 
-# SaprotHub version 1
+# SaprotHub version 1 (will be deprecated in future)
 ## Content
 
 - 0: Preliminary
