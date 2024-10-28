@@ -1,8 +1,8 @@
 Welcome to the SaprotHub wiki!
 
 
-
-# Content
+# SaprotHub version 1
+## Content
 
 - 0: Preliminary
   - [0.1: Task Overview](https://github.com/westlake-repl/SaprotHub/wiki/0.1:-Task-Overview)
