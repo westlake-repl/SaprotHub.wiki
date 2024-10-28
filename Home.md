@@ -23,3 +23,5 @@ Welcome to the SaprotHub wiki!
   - [3.3: Inverse Folding Prediction](https://github.com/westlake-repl/SaprotHub/wiki/3.3:-Inverse-Folding-Prediction)
 
 # SaprotHub v2
+
+## [FAQs](https://github.com/westlake-repl/SaprotHub/wiki/FAQs)
