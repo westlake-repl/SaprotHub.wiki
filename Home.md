@@ -1,7 +1,7 @@
 Welcome to the SaprotHub wiki!
 
 
-# SaprotHub version 1 (will be deprecated in future)
+# SaprotHub v1 (will be deprecated in future)
 ## Content
 
 - 0: Preliminary
@@ -21,3 +21,5 @@ Welcome to the SaprotHub wiki!
   - [3.1: Classification Regression Prediction](https://github.com/westlake-repl/SaprotHub/wiki/3.1:-Classification-Regression-Prediction)
   - [3.2: Mutational Effect Prediction](https://github.com/westlake-repl/SaprotHub/wiki/3.2:-Mutational-Effect-Prediction)
   - [3.3: Inverse Folding Prediction](https://github.com/westlake-repl/SaprotHub/wiki/3.3:-Inverse-Folding-Prediction)
+
+# SaprotHub v2
