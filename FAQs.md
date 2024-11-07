@@ -10,7 +10,7 @@ Epoch refers to the number of training iterations. A large value needs more trai
 Learning rate affects the convergence speed of the model. We find that ``5.0e-4`` is a good default value for SaProt 650M model and ``1.0e-3`` for SaProt 35M model.
 
 ## <a name="GoogleDrive-tutorial">Upload your file from Google Drive</a>
-### Step 1: Right click and share your file
+### Step 1: Upload the file to Google Drive. Then right click and share your file
 ![image](https://github.com/user-attachments/assets/9f2f6d1f-b71f-47cd-970a-018e35331391)
 
 ### Step 2: Set file permission
