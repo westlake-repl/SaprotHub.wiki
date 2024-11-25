@@ -2,7 +2,7 @@
 
 - 0: Preliminary
   - [0.1: Task Overview](#Task-Overview)
-  - [0.2: Dataset Overview](https://github.com/westlake-repl/SaprotHub/wiki/0.2:-Dataset-Overview)
+  - [0.2: Dataset Overview](#Dataset-Overview)
   - [0.3: Model Overview](https://github.com/westlake-repl/SaprotHub/wiki/0.3:-Model-Overview)
   - [0.4: Contribute to SaprotHub](https://github.com/westlake-repl/SaprotHub/wiki/0.4:-Contribute-to-SaprotHub)
 
