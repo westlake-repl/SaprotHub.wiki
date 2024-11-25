@@ -1,3 +1,4 @@
+# FAQs
 ## <a name="hyper-parameters">Introduction of training hyper-parameters</a>
 - **Batch size**  
 Batch size depends on the number of training samples. ``Adaptive`` (default choice) refers to automatic batch size according to your data size.
