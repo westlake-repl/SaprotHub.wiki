@@ -11,7 +11,7 @@ Learning rate affects the convergence speed of the model. We find that ``5.0e-4`
 
 ## <a name="GoogleDrive-tutorial">Get your file from Google Drive</a>
 ### Step 1: Upload the file to Google Drive. Then right click and share your file
-![image](https://github.com/user-attachments/assets/9f2f6d1f-b71f-47cd-970a-018e35331391)
+![image](https://github.com/user-attachments/assets/9f2f6d1f-b71f-47cd-970a-018e35331391)   
 
 ### Step 2: Set file permission
 <img width="389" alt="1730970134814" src="https://github.com/user-attachments/assets/d0ab4baf-ee5d-40ee-bd35-2581eb3c8227">
