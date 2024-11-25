@@ -206,7 +206,7 @@ If the current runtime type is CPU, you need to <font color=red>**switch it to G
 
 ## Task type
 
-Click [here](https://github.com/westlake-repl/SaprotHub/wiki/0.1:-Task-Overview#task-type) for detailed information on each task type.
+Click [here](#01-Task-Overview) for detailed information on each task type.
 
 1. Protein-level Classification
 2. Protein-level Regression
@@ -216,7 +216,7 @@ Click [here](https://github.com/westlake-repl/SaprotHub/wiki/0.1:-Task-Overview#
 
 ## Base model
 
-Click [here](https://github.com/westlake-repl/SaprotHub/wiki/0.3:-Model-Overview#model-type) for detailed information on each model type.
+Click [here](#03-Model-Overview) for detailed information on each model type.
 
 1. Official pretrained SaProt (35M)
 2. Official pretrained SaProt (650M)
@@ -436,7 +436,7 @@ You need to add some description for your model:
 
 ## Task type
 
-Click [here](https://github.com/westlake-repl/SaprotHub/wiki/0.1:-Task-Overview#task-type) for detailed information on each task type.
+Click [here](#01-Task-Overview) for detailed information on each task type.
 
 1. Protein-level Classification
 2. Protein-level Regression
@@ -446,7 +446,7 @@ Click [here](https://github.com/westlake-repl/SaprotHub/wiki/0.1:-Task-Overview#
 
 ## Model
 
-Click [here](https://github.com/westlake-repl/SaprotHub/wiki/0.3:-Model-Overview#model-type) for detailed information on each model type.
+Click [here](#03-Model-Overview) for detailed information on each model type.
 
 1. Trained by yourself on ColabSaprot
 2. Shared by peers on SaprotHub
