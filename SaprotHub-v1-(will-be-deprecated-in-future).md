@@ -92,3 +92,89 @@ For tasks that require **two protein sequences as input** (pair classification &
 | Get Structure-Aware Sequence                                 | [here](https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/SaprotHub.ipynb#scrollTo=BgsBSLcmBI7o)        |
 | Convert .fa file to .csv dataset (data type:`Multiple AA sequences`) | [here](https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/SaprotHub.ipynb#scrollTo=IDkm_OeABI7o)         |
 | Randomly split your dataset                                  | [here](https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/SaprotHub.ipynb#scrollTo=xtadHW9vBI7o) |
+
+# 0.3: Model Overview
+
+## Model type
+
+1. Official pretrained SaProt (35M)
+2. Official pretrained SaProt (650M)
+3. Trained by yourself on ColabSaprot
+4. Shared by peers on SaprotHub
+5. Saved in your local computer
+6. Multi-model on SaprotHub
+
+| Model type                           | Used for                         | Description                                                  | Input                                   |
+| ------------------------------------ | -------------------------------- | ------------------------------------------------------------ | --------------------------------------- |
+| `Official pretrained SaProt (35M)`   | Training                         | Train a protein language model based on SaProt(35M) with your dataset | -                                       |
+| `Official pretrained SaProt (650M)`  | Training                         | Train a protein language model based on SaProt(650M) with your dataset | -                                       |
+| `Trained by yourself on ColabSaprot` | Continually training, Prediction | Once you have completed training the model, select this option to use the model you have trained on ColabSaprot for continual training or prediction | Select the model from the dropdown menu |
+| `Shared by peers on SaprotHub`       | Continually training, Prediction | Use models shared on [SaprotHub](https://huggingface.co/SaProtHub) for continual training or prediction | Enter the model ID                      |
+| `Saved in your local computer`       | Continually training, Prediction | Use models saved on your local computer (.zip file which were saved when finishing training) for continual training or prediction | Upload the .zip file                    |
+| `Multi-models on SaprotHub`          | Prediction                       | Ensemble multiple models shared on [SaprotHub](https://huggingface.co/SaProtHub) for prediction.<br />Each sample will be predicted using multiple models. <br /><font color="red"> **Note that:**</font> For classification tasks, voting will be used to determine the final predicted category; for regression tasks, the predicted values from each model will be averaged. | Enter the model IDs                     |
+
+## How to find a model on SaprotHub
+
+1. Go to [Official SaProtHub Repository](https://huggingface.co/SaProtHub) to find some model based on your requirements.
+2. Copy the `Model ID` for future use.
+
+<img src="https://github.com/westlake-repl/SaProtHub/blob/main/Figure/train/model/SaprotHubModel.png?raw=true" align="center">
+
+# 0.4: Contribute to SaprotHub
+
+## Join SaprotHub Organization
+
+Before contributing to SaprotHub, you need to join the SaprotHub Huggingface Organization to gain write access to the subset of repos within the Organization that you have created.
+
+<img src="https://github.com/westlake-repl/SaProtHub/blob/main/Figure/contribute/join.png?raw=true" align="center">
+
+
+
+## Contribute to SaprotHub
+
+You have two ways to contribute to SaprotHub:
+
+### 1. Transfer your model to SaprotHub (Recommended)
+
+Once you have uploaded the model to your Huggingface repository using ColabSaprot, you can directly transfer your model to SaprotHub.
+
+<img src="https://github.com/westlake-repl/SaProtHub/blob/main/Figure/contribute/transfer.png?raw=true" align="center">
+
+
+
+### 2. Create a new model repository and upload model files
+
+You can manually create a new model repository on SaprotHub, and then upload the model files to this repository.
+
+<img src="https://github.com/westlake-repl/SaProtHub/blob/main/Figure/contribute/create.png?raw=true" align="center">
+
+# 1.1: Switch your runtime type to GPU
+
+## ⚠️**IMPORTANT**⚠️
+
+Before installing SaProt, please **SWITCH YOUR RUNTIME TYPE TO <font color=red>GPU!!!</font>**
+
+<br>
+
+## Current runtime type
+
+You can check the **current runtime type** in <font color=red>**the upper right corner of the page**</font>. 
+
+If the current runtime type is CPU, you need to <font color=red>**switch it to GPU (either the free T4 or the paid A100)**</font> for a better training experience.
+
+<img src="https://github.com/westlake-repl/SaProtHub/blob/main/Figure/Runtime.png?raw=true" height="300" width="400px" align="center">
+
+<br>
+
+## Switch runtime type
+
+**Please follow the steps below to switch the runtime to GPU:**
+
+1. Click the dropdown button
+2. Select option "Change runtime type"
+3. Select a GPU
+4. Click "Save" button
+5. <font color=red>Each time you switch the runtime, all code blocks need to be **re-executed**.</font>
+
+<img src="https://github.com/westlake-repl/SaProtHub/blob/main/Figure/Switch_Runtime.png?raw=true" height="400" width="800px" align="center">
+
