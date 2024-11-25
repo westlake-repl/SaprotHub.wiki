@@ -1,22 +1,22 @@
 # Catalog
 
 - 0: Preliminary
-  - [0.1: Task Overview](#Task-Overview)
-  - [0.2: Dataset Overview](#Dataset-Overview)
-  - [0.3: Model Overview](https://github.com/westlake-repl/SaprotHub/wiki/0.3:-Model-Overview)
-  - [0.4: Contribute to SaprotHub](https://github.com/westlake-repl/SaprotHub/wiki/0.4:-Contribute-to-SaprotHub)
+  - [0.1: Task Overview](#01-Task-Overview)
+  - [0.2: Dataset Overview](#02-Dataset-Overview)
+  - [0.3: Model Overview](#03-Model-Overview)
+  - [0.4: Contribute to SaprotHub](#04-Contribute-to-SaprotHub)
 
 - 1: Installation
-  - [1.1: Switch your runtime type to GPU](https://github.com/westlake-repl/SaprotHub/wiki/1.1:-Switch-your-runtime-type-to-GPU)
+  - [1.1: Switch your runtime type to GPU](#11-Switch-your-runtime-type-to-GPU)
 
 - 2: Train and Share your model
-  - [2.1: Train your model](https://github.com/westlake-repl/SaprotHub/wiki/2.1:-Train-your-model)
-  - [2.2: Upload your model](https://github.com/westlake-repl/SaprotHub/wiki/2.2:-Upload-your-model)
+  - [2.1: Train your model](#21-Train-your-model)
+  - [2.2: Upload your model](#22-Upload-your-model)
 
 - 3: Use your model to predict
-  - [3.1: Classification Regression Prediction](https://github.com/westlake-repl/SaprotHub/wiki/3.1:-Classification-Regression-Prediction)
-  - [3.2: Mutational Effect Prediction](https://github.com/westlake-repl/SaprotHub/wiki/3.2:-Mutational-Effect-Prediction)
-  - [3.3: Inverse Folding Prediction](https://github.com/westlake-repl/SaprotHub/wiki/3.3:-Inverse-Folding-Prediction)
+  - [3.1: Classification Regression Prediction](#31-Classification-Regression-Prediction)
+  - [3.2: Mutational Effect Prediction](#32-Mutational-Effect-Prediction)
+  - [3.3: Inverse Folding Prediction](#33-Inverse-Folding-Prediction)
 
 # 0.1: Task Overview
 Different models are designed for different tasks, so it's essential to understand **which type your task belongs to**.
