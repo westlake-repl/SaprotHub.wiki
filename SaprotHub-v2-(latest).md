@@ -16,7 +16,7 @@ This process involves showing the model examples, letting it make guesses, and t
 
 "Using existing models to make predictions" is like using a ready-made tool that has already learned a lot about proteins.
 
-Imagine you have a magical microscope that can look at a protein and tell you what it does or how it behaves without you having to teach it from scratch. You just show the microscope the protein, and it gives you useful information based on what it has seen before.
+Imagine you have a magical microscope that can look at a protein and tell you what it does or how it behaves. You just show the microscope the protein, and it gives you useful information based on what it has seen before.
 
 In the same way, using existing models in deep learning means taking a model that has already learned from lots of protein data and using it to predict things about new proteins without starting the learning process all over again. It's like borrowing the knowledge of a well-trained assistant to quickly understand and analyze new protein information.
 
