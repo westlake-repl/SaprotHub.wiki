@@ -1,4 +1,25 @@
-# FAQs
+# Introduction of options
+
+## What is model training?
+
+<img src=https://github.com/user-attachments/assets/61437191-9add-46d6-bd7f-edbcbe63e6dd width=60% />
+
+In simple terms, model training in deep learning is like teaching a computer how to recognize patterns in data. Just like how you learn from examples, a deep learning model learns from lots of protein data.
+
+During training, the model looks at many protein examples and adjusts itself to get better at predicting things like protein structure or function. It keeps practicing with the data until it gets really good at making accurate predictions.
+
+This process involves showing the model examples, letting it make guesses, and then correcting its mistakes so it improves over time. The goal is for the model to become skilled at understanding and interpreting protein data.
+
+## What is "using existing models to make prediction"?
+
+<img src=https://github.com/user-attachments/assets/2b9f871f-b386-444e-8768-eab30a75d557 width=60% />
+
+"Using existing models to make predictions in deep learning" is like using a ready-made tool that has already learned a lot about proteins.
+
+Imagine you have a magical microscope that can look at a protein and tell you what it does or how it behaves without you having to teach it from scratch. You just show the microscope the protein, and it gives you useful information based on what it has seen before.
+
+In the same way, using existing models in deep learning means taking a model that has already learned from lots of protein data and using it to predict things about new proteins without starting the learning process all over again. It's like borrowing the knowledge of a well-trained assistant to quickly understand and analyze new protein information.
+
 ## <a name="hyper-parameters">Introduction of training hyper-parameters</a>
 - **Batch size**  
 Batch size depends on the number of training samples. ``Adaptive`` (default choice) refers to automatic batch size according to your data size.
