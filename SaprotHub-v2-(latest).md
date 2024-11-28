@@ -43,4 +43,14 @@ Learning rate affects the convergence speed of the model. We find that ``5.0e-4`
 
 <img width="389" alt="1730970134814" src="https://github.com/user-attachments/assets/e517acda-023c-454f-aa4c-9524292c01a2">
 
+# A simple way to handle unexpected issues
+
+## Step 1: Open the session list
+![image](https://github.com/user-attachments/assets/b7adc178-6097-4db7-8801-cd4c1b6f4446)
+
+## Step 2: Delete you session
+![image](https://github.com/user-attachments/assets/9411acde-d7a9-438a-a65c-ee6cb7b36868)
+
+## Step 3: Reconnect and restart the program
+![image](https://github.com/user-attachments/assets/513f733c-c372-4f5a-9955-f1eca21c6386)
 
