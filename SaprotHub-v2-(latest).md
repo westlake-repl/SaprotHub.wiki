@@ -45,12 +45,12 @@ Learning rate affects the convergence speed of the model. We find that ``5.0e-4`
 
 # How to avoid losing connection during long-time training
 
-You may lose connection if your web page remains inactive for a while (even during training). To avoid this problem, you can manually add controls to the web console. It will then simulate human operations to keep the page active. The method is from [here](https://blog.csdn.net/jinniulema/article/details/128994223). Please note that your session will be disconnected when the maximum time limit is reached (12 hours).
+You may lose connection if your web page remains inactive for a while (even during training). To avoid this problem, you can manually add controls to the web console. It will then simulate human operations to keep the page active. The method is from [here](https://blog.csdn.net/jinniulema/article/details/128994223). Please note that due to Colab's time limit your session will be disconnected when the maximum time limit is reached (12 hours).
 
 ## Step 1: Press ``F12`` or ``Ctrl + Shift + i`` to open the console
-![image](https://github.com/user-attachments/assets/b8a3963c-dabe-4953-b159-989393b97371)
+![image](https://github.com/user-attachments/assets/4ea27bfa-7537-4cf3-915c-404cce706465)
 
-## Step 2: Copy the code below and run it on the console
+## Step 2: Copy the code below and paste it into the console. Then press ``Enter`` to run
 ```
 function ConnectButton(){
     console.log("Connect pushed"); 
@@ -58,7 +58,7 @@ function ConnectButton(){
 }
 setInterval(ConnectButton,60000);
 ```
-![image](https://github.com/user-attachments/assets/ba8cd267-3f70-4b92-aeda-0f8a81781fa8)
+![image](https://github.com/user-attachments/assets/3626e539-85e1-4a24-ad6f-857317f5c5b3)
 
 ## Step 3: When your training is done, remove the code
 ```
