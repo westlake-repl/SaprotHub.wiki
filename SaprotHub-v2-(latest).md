@@ -68,7 +68,7 @@ Finally, you will get a number and please record this number. It will be used to
 
 ![image](https://github.com/user-attachments/assets/fa391653-a7b4-488f-838e-3133db204390)
 
-## Step 3: When your training is done, terminate above program
+## Step 3: When your training is done, terminate above program. Please Copy the code below and paste it into the console. Then press ``Enter`` to run
 ```
 clearInterval(recorded_number) // Replace the number with your recorded number
 ```
