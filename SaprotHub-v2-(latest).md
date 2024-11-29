@@ -60,15 +60,19 @@ setInterval(ConnectButton,60000);
 ```
 ![image](https://github.com/user-attachments/assets/3626e539-85e1-4a24-ad6f-857317f5c5b3)
 
-If you encounter this warning, you should first type ``allow pasting`` into the console and press ``Enter`` to allow you broswer to paste.
+If you encounter this warning, you should first type ``allow pasting`` into the console and press ``Enter`` to allow your broswer to paste.
 
 ![image](https://github.com/user-attachments/assets/5e35cf28-bbdd-4998-919b-cfeecc46e5bc)
 
-## Step 3: When your training is done, remove the code
+Finally, you will get a number and please record this number. It will be used to terminate above program when your training is done.
+
+![image](https://github.com/user-attachments/assets/fa391653-a7b4-488f-838e-3133db204390)
+
+## Step 3: When your training is done, terminate above program
 ```
-clearInterval(recorded_number)
+clearInterval(recorded_number) // Replace the number with your recorded number
 ```
-![image](https://github.com/user-attachments/assets/b0d445fe-b7cc-4517-b43d-99a3ca63ca9e)
+![image](https://github.com/user-attachments/assets/dc192b47-df1b-4b76-bf93-ef400258923b)
 
 # A simple way to handle unexpected issues
 
