@@ -60,6 +60,10 @@ setInterval(ConnectButton,60000);
 ```
 ![image](https://github.com/user-attachments/assets/3626e539-85e1-4a24-ad6f-857317f5c5b3)
 
+If you encounter this warning, you should first type ``allow pasting`` into the console and press ``Enter`` to allow you broswer to paste.
+
+![image](https://github.com/user-attachments/assets/5e35cf28-bbdd-4998-919b-cfeecc46e5bc)
+
 ## Step 3: When your training is done, remove the code
 ```
 clearInterval(recorded_number)
