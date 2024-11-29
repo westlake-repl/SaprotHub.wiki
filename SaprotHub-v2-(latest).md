@@ -43,6 +43,29 @@ Learning rate affects the convergence speed of the model. We find that ``5.0e-4`
 
 <img width="389" alt="1730970134814" src="https://github.com/user-attachments/assets/e517acda-023c-454f-aa4c-9524292c01a2">
 
+# How to avoid losing connection during long-time training
+
+Google colab is not stable, and you may lose connection if your don't do anything for a while (even the training is running). To avoid this problem, you can manually add controls to the web console. It will then simulate human operations to keep the page active. The method is from [here](https://blog.csdn.net/jinniulema/article/details/128994223)
+
+## Step 1: Press ``F12`` or ``Ctrl + Shift + i`` to open the console
+![image](https://github.com/user-attachments/assets/b8a3963c-dabe-4953-b159-989393b97371)
+
+## Step 2: Copy the code below and run it on the console
+```
+function ConnectButton(){
+    console.log("Connect pushed"); 
+    document.querySelector("#top-toolbar > colab-connect-button").shadowRoot.querySelector("#connect").click() 
+}
+setInterval(ConnectButton,60000);
+```
+![image](https://github.com/user-attachments/assets/ba8cd267-3f70-4b92-aeda-0f8a81781fa8)
+
+## Step 3: When your training is done, remove the code
+```
+clearInterval(recorded_number)
+```
+![image](https://github.com/user-attachments/assets/b0d445fe-b7cc-4517-b43d-99a3ca63ca9e)
+
 # A simple way to handle unexpected issues
 
 ## Step 1: Open the session list
