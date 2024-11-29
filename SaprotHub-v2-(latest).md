@@ -45,7 +45,7 @@ Learning rate affects the convergence speed of the model. We find that ``5.0e-4`
 
 # How to avoid losing connection during long-time training
 
-Google colab is not stable, and you may lose connection if your don't do anything for a while (even the training is running). To avoid this problem, you can manually add controls to the web console. It will then simulate human operations to keep the page active. The method is from [here].(https://blog.csdn.net/jinniulema/article/details/128994223)
+You may lose connection if your web page remains inactive for a while (even during training). To avoid this problem, you can manually add controls to the web console. It will then simulate human operations to keep the page active. The method is from [here].(https://blog.csdn.net/jinniulema/article/details/128994223)
 
 ## Step 1: Press ``F12`` or ``Ctrl + Shift + i`` to open the console
 ![image](https://github.com/user-attachments/assets/b8a3963c-dabe-4953-b159-989393b97371)
