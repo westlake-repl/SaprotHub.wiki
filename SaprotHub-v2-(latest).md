@@ -76,14 +76,18 @@ Learning rate affects the convergence speed of the model. We find that ``5.0e-4`
 
 <img width="389" alt="1730970134814" src="https://github.com/user-attachments/assets/e517acda-023c-454f-aa4c-9524292c01a2">
 
-# How to avoid losing connection during long-time training
+# How to handle long-time training
 
-You may lose connection if your web page remains inactive for a while (even during training). To avoid this problem, you can manually add controls to the web console. It will then simulate human operations to keep the page active. The method is from [here](https://blog.csdn.net/jinniulema/article/details/128994223). Please note that due to Colab's time limit your session will be disconnected when the maximum time limit is reached (12 hours).
+You may lose connection if your web page remains inactive for a while (even during training). Here we provide two options to handle the problem. You can choose either one for your training task.
 
-## Step 1: Press ``F12`` or ``Ctrl + Shift + i`` to open the console
+## Option 1: Avoid losing connection during long-time training
+
+You can manually add controls to the web console. It will then simulate human operations to keep the page active. The method is from [here](https://blog.csdn.net/jinniulema/article/details/128994223). Please note that due to Colab's time limit your session will be disconnected when the maximum time limit is reached (12 hours).
+
+### Step 1: Press ``F12`` or ``Ctrl + Shift + i`` to open the console
 ![image](https://github.com/user-attachments/assets/4ea27bfa-7537-4cf3-915c-404cce706465)
 
-## Step 2: Copy the code below and paste it into the console. Then press ``Enter`` to run
+### Step 2: Copy the code below and paste it into the console. Then press ``Enter`` to run
 ```
 function ConnectButton(){
     console.log("Connect pushed"); 
@@ -101,11 +105,18 @@ Finally, you will get a number and please record this number. It will be used to
 
 ![image](https://github.com/user-attachments/assets/fa391653-a7b4-488f-838e-3133db204390)
 
-## Step 3: When your training is done, terminate above program. Please Copy the code below and paste it into the console. Then press ``Enter`` to run
+### Step 3: When your training is done, terminate above program. Please Copy the code below and paste it into the console. Then press ``Enter`` to run
 ```
 clearInterval(recorded_number) // Replace the number with your recorded number
 ```
 ![image](https://github.com/user-attachments/assets/dc192b47-df1b-4b76-bf93-ef400258923b)
+
+## Option 2: Resume training from provious model checkpoint
+
+At each epoch, ColabSaprot will automatically save the model checkpoint with the best performance on the validation dataset. And you can resume the training from the checkpoint.
+
+![image](https://github.com/user-attachments/assets/1c13da8a-8942-4b77-8b46-09ffd6b3c9b2)
+
 
 # A simple way to handle unexpected issues
 
