@@ -1,24 +1,57 @@
 # Introduction of options
 
-## What is model training?
+## What is "I want to train my own model"?
 
 <img src=https://github.com/user-attachments/assets/61437191-9add-46d6-bd7f-edbcbe63e6dd width=60% />
 
-In simple terms, model training in deep learning is like teaching a computer how to recognize patterns in data. Just like how you learn from examples, a deep learning model learns from lots of protein data.
+The "I want to train my own model" component in ColabSaprot empowers biologists to create customized protein models without any programming or machine learning expertise. Think of training as teaching the model to recognize patterns and make predictions based on your specific protein data - similar to how a student learns from examples.
 
-During training, the model looks at many protein examples and adjusts itself to get better at predicting things like protein structure or function. It keeps practicing with the data until it gets really good at making accurate predictions.
+This versatile training module accepts both protein sequences and structures as input, and supports over 100 different biological tasks (see [here](https://github.com/westlake-repl/SaprotHub/blob/main/task_list.md)). You can train models to:
 
-This process involves showing the model examples, letting it make guesses, and then correcting its mistakes so it improves over time. The goal is for the model to become skilled at understanding and interpreting protein data.
+- Predict protein-level properties (like function, localization, or stability)
+
+- Analyze residue-level features (such as binding sites or secondary structure)
+
+- Study protein-protein interactions
+
+- Perform various classification and regression tasks relevant to your research
+
+Simply provide your protein data and select your task of interest - ColabSaprot handles all the complex machine learning processes in the background. Whether you're studying enzyme activity, protein folding, or protein-protein interactions, this user-friendly tool helps you build specialized models tailored to your research needs without requiring technical expertise in AI or programming.
 
 ## What is "using existing models to make prediction"?
 
 <img src=https://github.com/user-attachments/assets/2b9f871f-b386-444e-8768-eab30a75d557 width=60% />
 
-"Using existing models to make predictions" is like using a ready-made tool that has already learned a lot about proteins.
+The "Use Existing Models to Make Prediction" component allows you to leverage pre-trained or fine-tuned Saprot models  for immediate predictions. You can utilize models you've personally trained, access shared models from the SaprotHub community, or even combine multiple models to enhance prediction accuracy.
 
-Imagine you have a magical microscope that can look at a protein and tell you what it does or how it behaves. You just show the microscope the protein, and it gives you useful information based on what it has seen before.
+This module supports all training tasks and introduces additional capabilities like:
 
-In the same way, using existing models in deep learning means taking a model that has already learned from lots of protein data and using it to predict things about new proteins without starting the learning process all over again. It's like borrowing the knowledge of a well-trained assistant to quickly understand and analyze new protein information.
+- Mutation effect prediction
+
+- Protein sequence design
+
+- Protein embedding extraction for downstream tasks
+
+For instance, you could predict protein properties using a model trained by another researcher, assess the impact of specific mutations, or design new protein sequences with desired characteristics. The module streamlines the prediction process - simply input your protein data, select the appropriate model(s), and obtain results within minutes. Whether you're exploring protein functions, optimizing sequences, or analyzing mutations, this tool provides a straightforward way to access state-of-the-art protein prediction capabilities without technical complexity.
+
+## What is "I want to share my model publicly"?
+<img src=https://github.com/user-attachments/assets/ebd0227c-b706-49cb-84c0-051c104ebdf2 width=60% />
+
+The "I Want to Share My Model Publicly" module embodies our Open Protein Modeling Consortium (OPMC) initiative, enabling seamless collaboration and knowledge sharing within the biological research community. This module allows biologists to share their high-quality trained models with one click, without requiring the release of their proprietary datasets - making model sharing more appealing to researchers who wish to maintain exclusive access to their valuable experimental data.
+
+Through SaprotHub, our dedicated model-sharing platform, researchers can easily discover relevant models using our specialized search engine (see here) with keyword functionality, access shared models, and perform continuous learning with their own data. When using peer-shared models, researchers are encouraged to provide appropriate citations and credits in their work. The advanced AI technologies underlying this sharing mechanism are detailed in our paper.
+
+This sharing ecosystem promotes a collaborative environment where:
+
+- Researchers can easily access and build upon each other's work
+
+- Models can be continuously improved through community contributions
+
+- Knowledge and resources are freely shared and utilized
+
+- Collaboration barriers are minimized
+
+By facilitating this open exchange of protein models, we aim to accelerate scientific discovery and foster a collaborative research environment where accessing, sharing, and building upon existing models becomes seamless and straightforward.
 
 # <a name="hyper-parameters">Introduction of training hyper-parameters</a>
 - **Batch size**  
