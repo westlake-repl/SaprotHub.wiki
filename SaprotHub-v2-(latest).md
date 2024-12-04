@@ -39,7 +39,7 @@ For instance, you could predict protein properties using a model trained by anot
 
 The "I Want to Share My Model Publicly" module embodies our Open Protein Modeling Consortium (OPMC) initiative, enabling seamless collaboration and knowledge sharing within the biological research community. This module allows biologists to share their high-quality trained models with one click, without requiring the release of their proprietary datasets - making model sharing more appealing to researchers who wish to maintain exclusive access to their valuable experimental data.
 
-Through SaprotHub, our dedicated model-sharing platform, researchers can easily discover relevant models using our specialized search engine (see here) with keyword functionality, access shared models, and perform continuous learning with their own data. When using peer-shared models, researchers are encouraged to provide appropriate citations and credits in their work. The advanced AI technologies underlying this sharing mechanism are detailed in our paper.
+Through SaprotHub, our dedicated model-sharing platform, researchers can easily discover relevant models using our specialized search engine (see [here](https://huggingface.co/spaces/SaProtHub/SaprotHub-search)) with keyword functionality, access shared models, and perform continuous learning with their own data. When using peer-shared models, researchers are encouraged to provide appropriate citations and credits in their work. The advanced AI technologies underlying this sharing mechanism are detailed in our paper.
 
 This sharing ecosystem promotes a collaborative environment where:
 
