@@ -22,7 +22,7 @@ Simply provide your protein data and select your task of interest - ColabSaprot 
 
 <img src=https://github.com/user-attachments/assets/2b9f871f-b386-444e-8768-eab30a75d557 width=60% />
 
-The "Use Existing Models to Make Prediction" component allows you to leverage pre-trained or fine-tuned Saprot models  for immediate predictions. You can utilize models you've personally trained, access shared models from the SaprotHub community, or even combine multiple models to enhance prediction accuracy.
+The "Use Existing Models to Make Prediction" component allows you to leverage pre-trained or fine-tuned Saprot models  for immediate predictions. You can utilize models you've personally trained (via the "I want to train my own model" component), access shared models from the SaprotHub community, or even combine multiple models to enhance prediction accuracy.
 
 This module supports all training tasks and introduces additional capabilities like:
 
