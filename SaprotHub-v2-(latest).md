@@ -4,7 +4,7 @@
 
 <img src=https://github.com/user-attachments/assets/61437191-9add-46d6-bd7f-edbcbe63e6dd width=60% />
 
-The "I want to train my own model" component in ColabSaprot empowers biologists to create customized protein models without any programming or machine learning expertise. Think of training as teaching the model to recognize patterns and make predictions based on your specific protein data - similar to how a student learns from examples.
+The "I want to train my own model" component in ColabSaprot empowers biologists to create customized protein models without much programming or machine learning expertise. Think of training as teaching the model to recognize patterns and make predictions based on your specific protein data - similar to how a student learns from examples.
 
 This versatile training module accepts both protein sequences and structures as input, and supports over 100 different biological tasks (see [here](https://github.com/westlake-repl/SaprotHub/blob/main/task_list.md)). You can train models to:
 
