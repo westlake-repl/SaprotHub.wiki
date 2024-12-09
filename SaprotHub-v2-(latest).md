@@ -125,8 +125,10 @@ At each epoch, ColabSaprot will automatically save the model checkpoint with the
 ## Step 2: Delete you session
 ![image](https://github.com/user-attachments/assets/9411acde-d7a9-438a-a65c-ee6cb7b36868)
 
-## Step 3: Follow below steps to switch to GPU. Then click the run button <img src='https://github.com/westlake-repl/SaProtHub/blob/dev/Figure/run_button.png?raw=true' height='25px' width='25px' align='center'> to run ColabSaprot
-<img src="https://github.com/westlake-repl/SaProtHub/blob/main/Figure/Switch_Runtime.png?raw=true" height="400" width="800px" align="center">
+## Step 3: Reconnect to a server
+
+![image](https://github.com/user-attachments/assets/2d621640-2612-430c-b09f-f1058ca3ba0e)
+
 
 # Share your model to official SaprotHub
 
