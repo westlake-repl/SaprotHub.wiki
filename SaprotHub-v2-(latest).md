@@ -127,7 +127,7 @@ At each epoch, ColabSaprot will automatically save the model checkpoint with the
 
 ## Step 3: Reconnect to a server
 
-![image](https://github.com/user-attachments/assets/2d621640-2612-430c-b09f-f1058ca3ba0e)
+![image](https://github.com/user-attachments/assets/b9f6faf5-96bb-4f60-a1eb-b927631b2d36)
 
 
 # Share your model to official SaprotHub
