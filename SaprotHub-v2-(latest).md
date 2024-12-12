@@ -139,5 +139,20 @@ At each epoch, ColabSaprot will automatically save the model checkpoint with the
 ![image](https://github.com/user-attachments/assets/58877413-1890-49a5-842f-ae59745c7c20)
 
 # FAQs for ColabSaprot
-## Can I open multiple ColabSaprot pages and use them simultaneously?
+## 1. Can I open multiple ColabSaprot pages and use them simultaneously?
 Due to Google Colab's synchronization mechanism, we should avoid opening multiple ColabSaprot webpages at the same time.
+ 
+## 2. How can I reconnect when encountering connection issues?
+If the program is still running when you lose connection, it will prevent you from reconnecting to the server, and all buttons on the interface are unresponsive, see below:
+
+![image](https://github.com/user-attachments/assets/4fff3f91-5fad-4815-bb3c-db7ea1fb117f)
+
+To solve this problem, you just need to stop the program.
+
+![image](https://github.com/user-attachments/assets/a577f59f-c5fb-4239-82ef-7c4357589da0)
+
+When the program is interrupted, you are able to reconnect to the server.
+
+![image](https://github.com/user-attachments/assets/5aa79cea-ff8e-4a02-b2c2-cd8cba084d25)
+
+And then you can click the run-button again to start to use ColabSaprot.
