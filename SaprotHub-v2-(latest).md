@@ -137,3 +137,7 @@ At each epoch, ColabSaprot will automatically save the model checkpoint with the
 
 ## Step 2: Change the owner of your model in ``setting``
 ![image](https://github.com/user-attachments/assets/58877413-1890-49a5-842f-ae59745c7c20)
+
+# FAQs for ColabSaprot
+## Can I open multiple ColabSaprot pages and use them simultaneously?
+Due to Google Colab's synchronization mechanism, we should avoid opening multiple ColabSaprot webpages at the same time.
