@@ -55,14 +55,14 @@ By facilitating this open exchange of protein models, we aim to accelerate scien
 
 ## As a beginner with no coding or ML experience, what ML concepts should I have to quickly use ColabSaprot?
 To better use ColabSaprot, it is beneficial to have a basic understanding of a few common concepts:
-- Basic idea of model training and model prediction
-- Differences between classification and regression tasks
-- Concepts of pre-training and fine-tuning
+- General idea of model training and model prediction
+- Concepts of classification and regression tasks
+- General idea of pre-training and fine-tuning
 - Purpose and differences among training/validation/test sets
-- Key hyperparameters (e.g., batch size, learning rate, training epoches)
-- Model overfitting and how to judge it using validation loss curves
+- Several hyperparameters (batch size, learning rate, training epochs)
+- Model overfitting and how to detect it through validation loss curves
 
-ColabSaprot features automated model saving before overfitting occurs and provides some automatic hyperparameter options. Understanding these basic concepts is enough for ML beginners. Understanding a few such concepts won't take much time for users, and it’s a one-time effort.
+ColabSaprot features automated model saving before overfitting occurs and provides some automatic hyperparameter options. For ML beginners, a basic understanding of these concepts is sufficient - you can quickly learn them through ChatGPT or ML blogs. It won't take much time, and is a one-time effort.
 
 # <a name="hyper-parameters">Introduction of training hyper-parameters</a>
 - **Batch size**  
