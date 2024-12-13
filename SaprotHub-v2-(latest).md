@@ -168,8 +168,12 @@ When the program is interrupted, you are able to reconnect to the server.
 
 And then you can click the run-button again to start to use ColabSaprot.
 
-## 3. How can I know how well my model is performing during training? How can I judge whether the model is overfitting?
-We provide visualizations for evaluation results on the validation set (see the figure below). These results reflect the model's accuracy in predicting unseen proteins. However, if you notice a rapid decline in performance after several training steps, it suggests that your model is overfitting to the training data. But don’t worry, ColabSaprot provides automatic model saving before overfitting occurs, so there is no need to worry about your model getting worse. Despite that, if you only have a few dozen training samples, Saprot or other PLMs may not work well. This is a challenge for the entire AI community. 
+## 3. How do I know how well my model is performing during training? Can I know if my model is overfitting?
+We present accuracy visualizations based on the validation set performance (illustrated in the figure below). Additionally, we evaluate the model's generalization capability by reporting its performance on the testing set, which consists of previously unseen protein samples throughout the entire training process, including hyperparameter searching. 
+
+During training, if you observe a significant performance deterioration in the validation set after multiple training steps, this indicates potential model overfitting. To address this concern, ColabSaprot implements automatic model checkpointing to preserve the optimal model state before overfitting occurs.
+
+However, it's important to note that when working with extremely small datasets (only a few dozen training samples), both Saprot and other protein language models may show limited effectiveness. This remains an ongoing challenge in the field of artificial intelligence.
 
 ![image](https://github.com/user-attachments/assets/58092d8b-de93-4f32-bbcb-0479900e26ef)
 
