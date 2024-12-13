@@ -53,15 +53,16 @@ This sharing ecosystem promotes a collaborative environment where:
 
 By facilitating this open exchange of protein models, we aim to accelerate scientific discovery and foster a collaborative research environment where accessing, sharing, and building upon existing models becomes seamless and straightforward.
 
-## What basic machine learning knowledge do I need to know to better use ColabSaprot?
+## As a beginner with no coding or ML experience, what ML concepts should I have to quickly use ColabSaprot?
 To better use ColabSaprot, it is beneficial to have a basic understanding of a few common concepts:
-- what is the basic idea of model training and model prediction.
-- what is classification and regression task.
-- What is the meaning of training/validation/test sets.
-- What is the meaning of some key hyper-parameters, e.g. batch size, learning rate, etc.
-- What is model overfitting and how to judge the overfitting from visualized training curves.
+- Basic idea of model training and model prediction
+- Differences between classification and regression tasks
+- Concepts of pre-training and fine-tuning
+- Purpose and differences among training/validation/test sets
+- Key hyperparameters (e.g., batch size, learning rate, training epoches)
+- Model overfitting and how to judge it using validation loss curves
 
-As stated in the paper, ColabSaprot will help users save the best model before overfitting occurs so it is enough as long as the users know these concepts. Understanding a few such concepts won't take much time for users, and it’s a one-time effort.
+ColabSaprot features automated model saving before overfitting occurs and provides some automatic hyperparameter options. Understanding these basic concepts is enough for ML beginners. Understanding a few such concepts won't take much time for users, and it’s a one-time effort.
 
 # <a name="hyper-parameters">Introduction of training hyper-parameters</a>
 - **Batch size**  
