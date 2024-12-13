@@ -54,7 +54,7 @@ This sharing ecosystem promotes a collaborative environment where:
 By facilitating this open exchange of protein models, we aim to accelerate scientific discovery and foster a collaborative research environment where accessing, sharing, and building upon existing models becomes seamless and straightforward.
 
 ## As a beginner with no coding or ML experience, what ML concepts should I have to quickly use ColabSaprot?
-To better use ColabSaprot, it is beneficial to have a basic understanding of a few common concepts:
+To better use ColabSaprot, it is beneficial to have a basic understanding of the following common concepts:
 - General idea of model training and model prediction
 - Concepts of classification and regression tasks
 - General idea of pre-training and fine-tuning
