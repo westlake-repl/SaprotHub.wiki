@@ -77,11 +77,11 @@ Learning rate affects the convergence speed of the model. We find that ``5.0e-4`
 
 # How to handle long-time training
 
-You may lose connection if your web page remains inactive for a while (even during training). Here we provide two options to handle the problem. You can choose either one for your training task.
+Training sessions may timeout after several hours of browser inactivity. Choose one of these two solutions to ensure successful completion:
 
 ## Option 1: Avoid losing connection during long-time training
 
-You can manually add controls to the web console. It will then simulate human operations to keep the page active. The method is from [here](https://blog.csdn.net/jinniulema/article/details/128994223). Please note that due to Colab's time limit your session will be disconnected when the maximum time limit is reached (12 hours).
+You can manually add controls to the web console. It will then simulate human operations to keep the page active. The method is from [here](https://blog.csdn.net/jinniulema/article/details/128994223). Please note that due to Colab's time limit, your session will be disconnected when the maximum time limit is reached (>12 hours for free user, or >24 hours for Colab Pro user).
 
 ### Step 1: Press ``F12`` or ``Ctrl + Shift + i`` to open the console
 ![image](https://github.com/user-attachments/assets/4ea27bfa-7537-4cf3-915c-404cce706465)
