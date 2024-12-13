@@ -169,6 +169,7 @@ When the program is interrupted, you are able to reconnect to the server.
 And then you can click the run-button again to start to use ColabSaprot.
 
 ## 3. How can I know how well my model is performing during training? How can I judge whether the model is overfitting?
-We provide visualizations for evaluation results on the validation set (see the figure below). These results reflect the model's accuracy in predicting unseen proteins. Generally, results improve with iterative training. However, if you notice a decline in performance after several training steps, it suggests that your model is overfitting to the training data. Fortunately, ColabSaprot offers automated model saving before overfitting occurs, so there's no need to worry about your model becoming useless.
+We provide visualizations for evaluation results on the validation set (see the figure below). These results reflect the model's accuracy in predicting unseen proteins. However, if you notice a rapid decline in performance after several training steps, it suggests that your model is overfitting to the training data. But don’t worry, ColabSaprot provides automatic model saving before overfitting occurs, so there is no need to worry about your model getting worse. Despite that, if you only have a few dozen training samples, Saprot or other PLMs may not work well. This is a challenge for the entire AI community. 
+
 ![image](https://github.com/user-attachments/assets/58092d8b-de93-4f32-bbcb-0479900e26ef)
 
