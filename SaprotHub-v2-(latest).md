@@ -53,6 +53,16 @@ This sharing ecosystem promotes a collaborative environment where:
 
 By facilitating this open exchange of protein models, we aim to accelerate scientific discovery and foster a collaborative research environment where accessing, sharing, and building upon existing models becomes seamless and straightforward.
 
+## What basic machine learning knowledge do I need to know to better use ColabSaprot?
+To better use ColabSaprot, it is beneficial to have a basic understanding of a few common concepts:
+- what is the basic idea of model training and model prediction.
+- what is classification and regression task.
+- What is the meaning of training/validation/test sets.
+- What is the meaning of some key hyper-parameters, e.g. batch size, learning rate, etc.
+- What is model overfitting and how to judge the overfitting from visualized training curves.
+
+As stated in the paper, ColabSaprot will help users save the best model before overfitting occurs so it is enough as long as the users know these concepts. Understanding a few such concepts won't take much time for users, and it’s a one-time effort.
+
 # <a name="hyper-parameters">Introduction of training hyper-parameters</a>
 - **Batch size**  
 The batch size should be chosen based on your training dataset size. Adaptive (the preferred default) automatically determines the batch size through our implementation based on your data size. You can also set it manually - for large datasets, use values like 32, 64, 128, 256; for smaller datasets, use 8, 4, or 2. Note that when setting your own batch size, GPU memory usage is not guaranteed.
