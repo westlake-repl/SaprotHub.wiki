@@ -176,6 +176,6 @@ During training, if you observe a significant performance deterioration in the v
 However, it's important to note that when working with extremely small datasets (only a few dozen training samples), both Saprot and other protein language models may show limited effectiveness. This remains an ongoing challenge in the field of artificial intelligence.
 
 ![training_curve_reg_00](https://github.com/user-attachments/assets/ce24c8ee-3d9d-4cd7-96f0-f6fc85b485aa)
-<img src=https://github.com/user-attachments/assets/643e545d-17e4-4b38-bc6d-dd1bdd8fdaf0 width=35% />
+<img src=https://github.com/user-attachments/assets/643e545d-17e4-4b38-bc6d-dd1bdd8fdaf0 width=50% />
 
 
