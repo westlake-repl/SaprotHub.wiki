@@ -169,7 +169,7 @@ After the program stops, wait for a moment and you will be automatically reconne
 And then you can click the run-button again to start to use ColabSaprot.
 
 ## 3. How do I know how well my model is performing during training? Can I know if my model is overfitting?
-We present accuracy visualizations based on the validation set performance (illustrated in the figure below). Additionally, we evaluate the model's generalization capability by reporting its performance on the testing set, which consists of previously unseen protein samples throughout the entire training process, including hyperparameter searching. 
+We present accuracy visualizations based on the validation set performance (illustrated in the figure below). Additionally, we evaluate the model's generalization capability by reporting its performance on the testing set, which consists of previously unseen protein samples throughout the entire training process. 
 
 During training, if you observe a significant performance deterioration in the validation set after multiple training steps, this indicates potential model overfitting. To address this concern, ColabSaprot implements automatic model checkpointing to preserve the optimal model state before overfitting occurs.
 
