@@ -168,12 +168,12 @@ After the program stops, wait for a moment and you will be automatically reconne
 
 And then you can click the run-button again to start to use ColabSaprot.
 
-## 3. How do I know how well my model is performing during training? Can I know if my model is overfitting?
-We present accuracy visualizations based on the validation set performance (illustrated in the figure below). Additionally, we evaluate the model's generalization capability by reporting its performance on the testing set, which consists of previously unseen protein samples throughout the entire training process. 
+## 3. How can I monitor model performance during training and detect overfitting?
+Model performance monitoring in ColabSaprot is facilitated through real-time visualization of validation set metrics (shown below). We assess generalization capability by evaluating performance on a testing set comprising protein samples that remain completely isolated from the training process.
 
-During training, if you observe a significant performance deterioration in the validation set after multiple training steps, this indicates potential model overfitting. To address this concern, ColabSaprot implements automatic model checkpointing to preserve the optimal model state before overfitting occurs.
+During training, a sustained decline in validation set performance across multiple epochs signals potential overfitting. ColabSaprot addresses this through automatic model checkpointing, preserving optimal model parameters before performance degradation occurs.
 
-However, it's important to note that when working with extremely small datasets (only a few dozen training samples), both Saprot and other protein language models may show limited effectiveness. This remains an ongoing challenge in the field of artificial intelligence.
+Note: Both Saprot and other protein language models may show limited efficacy when trained on extremely small datasets (fewer than several dozen samples or when using the provided toy datasets). This limitation represents a key challenge in contemporary machine learning.
 
 ![training_curve_reg_00](https://github.com/user-attachments/assets/ce24c8ee-3d9d-4cd7-96f0-f6fc85b485aa)
 <img src=https://github.com/user-attachments/assets/643e545d-17e4-4b38-bc6d-dd1bdd8fdaf0 width=50% />
