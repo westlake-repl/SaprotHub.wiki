@@ -4,7 +4,6 @@
   - [0.1: Task Overview](#01-Task-Overview)
   - [0.2: Dataset Overview](#02-Dataset-Overview)
   - [0.3: Model Overview](#03-Model-Overview)
-  - [0.4: Contribute to SaprotHub](#04-Contribute-to-SaprotHub)
 
 - 1: Installation
   - [1.1: Switch your runtime type to GPU](#11-Switch-your-runtime-type-to-GPU)
@@ -19,7 +18,7 @@
 # 0.1: Task Overview
 Different models are designed for different tasks, so it's essential to understand **which type your task belongs to**.
 
-📍To view the full list of tasks supported by ColabSaprot, please refer to [task_list.md](https://github.com/westlake-repl/SaProtHub/blob/main/task_list.md).
+📍To view the full list of tasks supported by ColabProTrek and ColabProtT5, please refer to [task_list.md](https://github.com/westlake-repl/SaProtHub/blob/main/task_list.md).
 
 ## Task type
 
@@ -35,7 +34,7 @@ Here are the task types and their description, so you can recognize your task ty
 
 ## Classification and Regression prediction task
 
-Train a model based on SaProt and use it to make prediction.
+Train a model and use it to make prediction.
 
 | Task Type                          | Task Description                                             | Example                                                      |
 | ---------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
@@ -68,7 +67,7 @@ For tasks that require **two protein sequences as input** (pair classification &
 ## Model type
 
 1. Official pretrained ProTrek or ProtT5
-2. Trained by yourself on ColabSaprot
+2. Trained by yourself on ColabProTrek or ColabProtT5
 3. Shared by peers on ProTrekHub or ProtT5Hub
 4. Saved in your local computer
 
@@ -76,7 +75,7 @@ For tasks that require **two protein sequences as input** (pair classification &
 
 ## ⚠️**IMPORTANT**⚠️
 
-Before installing SaProt, please **SWITCH YOUR RUNTIME TYPE TO <font color=red>GPU!!!</font>**
+Before installing ColabProTrek or ColabProtT5, please **SWITCH YOUR RUNTIME TYPE TO <font color=red>GPU!!!</font>**
 
 <br>
 
@@ -163,7 +162,7 @@ Example of comlum `label` for different task type (the data type in these exampl
 | --------------- | ------------------------------------------------------------ |
 | `batch_size`    | `batch_size` depends on the number of training samples. "Adaptive" (default choice) refers to automatic batch size according to your data size. <br />If your training data set is large enough, you can use 32, 64, 128, 256, ..., others can be set to 8, 4, 2.<br /><font color="red"> **Note that:**</font> You can not use a larger batch size if you use the Colab default T4 GPU. Strongly suggest you subscribe to Colab Pro for an A100 GPU.). |
 | `max_epochs`    | `max_epochs`  refers to the maximum number of training iterations. A larger value needs more training time. The best model will be saved after each iteration. You can adjust `max_epochs` to control training duration. <br /><font color="red"> **Note that:**</font> The max running time of colab is 12hrs for unsubscribed user or 24hrs for Colab Pro+ user |
-| `learning_rate` | `learning_rate` affects the convergence speed of the model. Through experimentation, we have found that `5.0e-4` is a good default value for base model `Official pretrained SaProt (650M)` and `1.0e-3` for `Official pretrained SaProt (35M)`. |
+| `learning_rate` | `learning_rate` affects the convergence speed of the model.|
 
 ### Advanced Config
 
@@ -273,7 +272,7 @@ You can monitor the training process by these plots. After training, check the t
 
 # 2.2: Upload your model
 
-You can upload the model to your Huggingface repository and then contribute it to SaprotHub.
+You can upload the model to your Huggingface repository and then contribute it to ProTrekHub or ProtT5Hub.
 
 ## Config
 
@@ -339,10 +338,9 @@ Click [here](#01-Task-Overview) for detailed information on each task type.
 
 Click [here](#03-Model-Overview) for detailed information on each model type.
 
-1. Trained by yourself on ColabSaprot
-2. Shared by peers on SaprotHub
+1. Trained by yourself on ColabProTrek or ColabProtT5
+2. Shared by peers on ProTrekHub or ProtT5Hub
 3. Saved in your local computer
-4. Multi-models on SaprotHub
 
 ## Dataset
 
