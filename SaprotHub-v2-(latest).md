@@ -82,6 +82,7 @@ A positive score means the mutation is better than the wild type from evolution 
 **Details**
 
 Saprot predicts mutational effects using the **log odds ratio at the mutated position**, which was proposed by Meier et al. in [Language models enable zero-shot prediction of the effects of mutations on protein function](https://proceedings.neurips.cc/paper/2021/hash/f51338d736f95dd42427296047067694-Abstract.html). In the original paper, the calculation is formalized as follows:
+
 <img src=https://github.com/user-attachments/assets/99baec7f-1e00-4f85-b761-2a34acd346f3 width=50% />
 
 We denote $V$ as residue alphabet, $F$ as Foldseek 3Di alphabet and $V × F$ as the cartesian product of $V$ and $F$. Here **$T$** represents all mutations and $s_t ∈ V$ is the residue type for mutant and wild-type sequence. [Saprot](https://doi.org/10.1101/2023.10.01.560349) slightly modify the formula above to adapt to the structure-aware vocabulary, where the probability assigned to each residue corresponds to the summation of tokens encompassing that specific residue type, as shown below:
